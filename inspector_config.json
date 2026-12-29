@@ -1,0 +1,7 @@
+{
+  "base_url": "http://127.0.0.1:8080",
+  "model": "/models/ModelName.gguf",
+  "tests": "tests.json",
+  "max_tokens": 2048,
+  "temperature": 0.0
+}

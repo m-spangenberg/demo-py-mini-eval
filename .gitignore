@@ -1,0 +1,15 @@
+# Model weights and generated media — never commit
+*.safetensors
+*.mp4
+*.webm
+output/
+models/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
